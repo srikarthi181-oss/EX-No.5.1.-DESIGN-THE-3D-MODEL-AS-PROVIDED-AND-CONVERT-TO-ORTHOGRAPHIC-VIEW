@@ -12,38 +12,35 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-**STEP-1:**
+**STEP 1:** Open Fusion 360 and create a new design. Save the file with a suitable name.
 
-Open Autodesk Fusion 360 and create a new design file.
+**STEP 2:** Start a sketch on the plane that best matches the given model. Use the required sketch tools to draw its profile, then click **Finish Sketch**.
 
-**STEP-2:**
+**STEP 3:** Apply dimensions and constraints to the sketch so its shape and size match the given figure.
 
-Select the Sketch option and choose the required plane to create a new sketch.
+**STEP 4:** Use **Extrude** to give the sketch the required thickness or height and form the 3D model. Add any remaining features needed to match the model.
 
-**STEP-3:**
+**STEP 5:** Review the model and make any necessary adjustments. Save the design.
 
-1. Draw the required 2D sketch using Circle, Line and Trim tools according to the given figure.
-2. Click Finish Sketch after completing the sketch.
+**STEP 6:** Choose **Design > Drawing > From Design** to create a drawing. Place the base view on the sheet, then use **Projected View** to add the front, top, and side views.
 
-**STEP-4:**
-
-Select the Extrude tool and provide the required height to convert the 2D sketch into a 3D model.
-
-**STEP-5:**
-
-Open the Design workspace and select the Drawing option to create a drawing from the 3D model.
-
-**STEP-6:**
-
-1. Select the Base View and place it in the drawing sheet.
-2. Use the Projected View tool to generate the front, top and side views.
-3. Adjust the positions of the views and click OK to complete the orthographic projection.
+**STEP 7:** Arrange the views on the sheet, check their alignment, and save the drawing.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
-## OUTPUT
-<img width="1100" height="772" alt="Screenshot 2026-12-04 152519" src="https://github.com/user-attachments/assets/56752e2e-b9e4-4b1e-afe4-5ecaa9404e24" />
+
+<img width="1437" height="972" alt="Screenshot 2026-12-06 175133" src="https://github.com/user-attachments/assets/58bbe5a3-dcaf-400d-a5aa-fee79f54dbc0" />
+
+<img width="1862" height="978" alt="Screenshot 2026-12-06 175100" src="https://github.com/user-attachments/assets/34e77e91-f7ee-4b20-be36-87c7513fc1ca" />
+
+
+
+
+## OUTPUT :
+<img width="1097" height="777" alt="Screenshot 2026-12-06 175003" src="https://github.com/user-attachments/assets/b0af2c9c-5f7f-42e3-b7ed-4f7cb634302b" />
+
+
 
 
 ## RESULT:
